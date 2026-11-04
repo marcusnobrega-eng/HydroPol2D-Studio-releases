@@ -23,7 +23,7 @@ See **[INSTALL.md](INSTALL.md)**. In short: unzip, open the app, paste your lice
 
 Studio needs a personal license code. The code works offline on every computer you install Studio on. To get one, contact Marcus N. Gomes Jr. ([@marcusnobrega-eng](https://github.com/marcusnobrega-eng)).
 
-HydroPol2D Studio is commercial software. All rights reserved. Do not share your license code, and do not decompile or change the app.
+HydroPol2D Studio is commercial software. All rights reserved. Do not share your license code, and do not decompile or change the app. The full terms are in `LICENSE.txt` in the zip, and the open-source parts of the app in `THIRD_PARTY_NOTICES.txt`.
 
 ## Open-source model
 

@@ -27,12 +27,30 @@ xattr -dr com.apple.quarantine "/Applications/HydroPol2D Studio.app"
 
 ## About your license
 
-- Your code works on any computer you install Studio on. Enter the same code on each one.
+- Your code is personal. It works on any computer you install Studio on: enter the same code on each one. Please do not share it.
+- Studio is licensed, not sold. Do not give copies of it to anyone else, offer it as a service, or decompile or change it. The full terms are in `LICENSE.txt`, next to the app in the zip, and the open-source parts of the app and their licenses are listed in `THIRD_PARTY_NOTICES.txt`.
 - Studio checks the code on your computer. It does not need the internet for this.
-- Studio tells you when fewer than 30 days are left. For a new code, contact Marcus N. Gomes Jr.
+- Studio tells you when fewer than 30 days are left. For a new code, write to Marcus N. Gomes Jr. (marcusnobrega.engcivil@gmail.com).
+- To enter a new code, for example a renewal, choose **Help › Change license…**.
 - Studio keeps the code here:
   - Mac: `~/Library/Application Support/HydroPol2D Studio/license.txt`
   - Windows: `%APPDATA%\HydroPol2D Studio\license.txt`
-
-  To enter a different code, delete that file and open Studio again.
 - Keep your computer's date correct. Studio refuses to start if the date is set back before the last time you used it.
+- A HydroPol2D Case Builder code does not open Studio. Studio has the Case Builder inside (**New model**), under Studio's own code.
+- The results of each run record the name on the license and a short fingerprint of the code (in `run_manifest.json`), never the email.
+
+## Uninstalling
+
+Delete **HydroPol2D Studio** from Applications (Mac) or its folder (Windows). Studio also
+keeps these, which you can delete when you no longer need them:
+
+| What | Mac | Windows |
+|---|---|---|
+| License code | `~/Library/Application Support/HydroPol2D Studio/` | `%APPDATA%\HydroPol2D Studio\` |
+| Crash reports and error log | `~/Library/Logs/HydroPol2D Studio/` | `%LOCALAPPDATA%\HydroPol2D Studio\Logs\` |
+| Downloaded data and tools (can be several GB) | `~/.cache/hydropol2d-case-builder/` | `%USERPROFILE%\.cache\hydropol2d-case-builder\` |
+| Window layout and recent models | `~/Library/Preferences/com.hydropol2d.Studio.plist` | Registry: `HKEY_CURRENT_USER\Software\HydroPol2D\Studio` |
+| Copernicus and NASA Earthdata logins | Keychain Access: entries named `hydropol2d:…` | Credential Manager: entries named `hydropol2d:…` |
+| NASA Earthdata token (if you saved one) | `~/.config/hydropol2d-case-builder/earthdata_token` | `%USERPROFILE%\.config\hydropol2d-case-builder\earthdata_token` |
+
+Your models and results stay in the folders you chose for them.
